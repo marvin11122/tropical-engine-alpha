@@ -1,0 +1,294 @@
+{
+  "query": "research_report",
+  "generated_at": "2026-12-11T06:25:32.412335+00:00",
+  "total_claims": 8,
+  "path_length": 4,
+  "total_weight": 42603.74228571429,
+  "path_indices": [
+    0,
+    3,
+    5,
+    7
+  ],
+  "path_claims": [
+    "CUDA is NVIDIA's platform for accelerated computing and the foundation for GPU computing.",
+    "CUDA is NVIDIA's platform for accelerated computing, providing the software layer that\nenables applications to harness the power of GPUs.",
+    "CUDA is a parallel computing platform and programming model developed by NVIDIA that\nenables dramatic increases in computing performance by harnessing the power of the GPU.",
+    "This CUDA Programming Guide is the official, comprehensive resource on the CUDA programming\nmodel and how to write code that executes on the GPU using the CUDA platform."
+  ],
+  "edge_justifications": [
+    {
+      "src": 0,
+      "dst": 3,
+      "weight": 0.6500833333333333,
+      "alpha": 0.4,
+      "semantic": 0.5833333333333334,
+      "beta": 0.3,
+      "evidence": 0.7224999999999999,
+      "gamma": 0.2,
+      "logical": 1.0,
+      "delta": 0.1,
+      "contradiction": 0.0
+    },
+    {
+      "src": 3,
+      "dst": 5,
+      "weight": 0.604985294117647,
+      "alpha": 0.4,
+      "semantic": 0.47058823529411764,
+      "beta": 0.3,
+      "evidence": 0.7224999999999999,
+      "gamma": 0.2,
+      "logical": 1.0,
+      "delta": 0.1,
+      "contradiction": 0.0
+    },
+    {
+      "src": 5,
+      "dst": 7,
+      "weight": 0.5681013513513513,
+      "alpha": 0.4,
+      "semantic": 0.3783783783783784,
+      "beta": 0.3,
+      "evidence": 0.7224999999999999,
+      "gamma": 0.2,
+      "logical": 1.0,
+      "delta": 0.1,
+      "contradiction": 0.0
+    }
+  ],
+  "contradictions": [],
+  "low_evidence_flags": [
+    {
+      "claim_idx": 0,
+      "claim": "CUDA is NVIDIA's platform for accelerated computing and the foundation for GPU computing.",
+      "source": "https://developer.nvidia.com/cuda-zone",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    },
+    {
+      "claim_idx": 3,
+      "claim": "CUDA is NVIDIA's platform for accelerated computing, providing the software layer that\nenables applications to harness the power of GPUs.",
+      "source": "https://developer.nvidia.com/cuda-zone",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    },
+    {
+      "claim_idx": 5,
+      "claim": "CUDA is a parallel computing platform and programming model developed by NVIDIA that\nenables dramatic increases in computing performance by harnessing the power of the GPU.",
+      "source": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    },
+    {
+      "claim_idx": 7,
+      "claim": "This CUDA Programming Guide is the official, comprehensive resource on the CUDA programming\nmodel and how to write code that executes on the GPU using the CUDA platform.",
+      "source": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    }
+  ],
+  "avg_semantic": 0.47743331566860975,
+  "avg_evidence": 0.7224999999999998,
+  "avg_logical": 1.0,
+  "avg_contradiction": 0.0,
+  "overall_confidence": 1.0,
+  "recommendation": "Pfad als konsistent betrachtet. Empfohlen für weitere Verarbeitung.",
+  "type": "consensus_validation_report"
+}
+{
+  "query": "research_report",
+  "generated_at": "2026-12-11T06:25:40.641399+00:00",
+  "total_claims": 8,
+  "path_length": 4,
+  "total_weight": 42603.74228571429,
+  "path_indices": [
+    0,
+    3,
+    5,
+    7
+  ],
+  "path_claims": [
+    "CUDA is NVIDIA's platform for accelerated computing and the foundation for GPU computing.",
+    "CUDA is NVIDIA's platform for accelerated computing, providing the software layer that\nenables applications to harness the power of GPUs.",
+    "CUDA is a parallel computing platform and programming model developed by NVIDIA that\nenables dramatic increases in computing performance by harnessing the power of the GPU.",
+    "This CUDA Programming Guide is the official, comprehensive resource on the CUDA programming\nmodel and how to write code that executes on the GPU using the CUDA platform."
+  ],
+  "edge_justifications": [
+    {
+      "src": 0,
+      "dst": 3,
+      "weight": 0.6500833333333333,
+      "alpha": 0.4,
+      "semantic": 0.5833333333333334,
+      "beta": 0.3,
+      "evidence": 0.7224999999999999,
+      "gamma": 0.2,
+      "logical": 1.0,
+      "delta": 0.1,
+      "contradiction": 0.0
+    },
+    {
+      "src": 3,
+      "dst": 5,
+      "weight": 0.604985294117647,
+      "alpha": 0.4,
+      "semantic": 0.47058823529411764,
+      "beta": 0.3,
+      "evidence": 0.7224999999999999,
+      "gamma": 0.2,
+      "logical": 1.0,
+      "delta": 0.1,
+      "contradiction": 0.0
+    },
+    {
+      "src": 5,
+      "dst": 7,
+      "weight": 0.5681013513513513,
+      "alpha": 0.4,
+      "semantic": 0.3783783783783784,
+      "beta": 0.3,
+      "evidence": 0.7224999999999999,
+      "gamma": 0.2,
+      "logical": 1.0,
+      "delta": 0.1,
+      "contradiction": 0.0
+    }
+  ],
+  "contradictions": [],
+  "low_evidence_flags": [
+    {
+      "claim_idx": 0,
+      "claim": "CUDA is NVIDIA's platform for accelerated computing and the foundation for GPU computing.",
+      "source": "https://developer.nvidia.com/cuda-zone",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    },
+    {
+      "claim_idx": 3,
+      "claim": "CUDA is NVIDIA's platform for accelerated computing, providing the software layer that\nenables applications to harness the power of GPUs.",
+      "source": "https://developer.nvidia.com/cuda-zone",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    },
+    {
+      "claim_idx": 5,
+      "claim": "CUDA is a parallel computing platform and programming model developed by NVIDIA that\nenables dramatic increases in computing performance by harnessing the power of the GPU.",
+      "source": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    },
+    {
+      "claim_idx": 7,
+      "claim": "This CUDA Programming Guide is the official, comprehensive resource on the CUDA programming\nmodel and how to write code that executes on the GPU using the CUDA platform.",
+      "source": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    }
+  ],
+  "avg_semantic": 0.47743331566860975,
+  "avg_evidence": 0.7224999999999998,
+  "avg_logical": 1.0,
+  "avg_contradiction": 0.0,
+  "overall_confidence": 0.7077233262674439,
+  "recommendation": "Pfad als konsistent betrachtet. Empfohlen für weitere Verarbeitung.",
+  "type": "consensus_validation_report"
+}
+{
+  "query": "research_report",
+  "generated_at": "2026-12-11T06:26:01.237745+00:00",
+  "total_claims": 8,
+  "path_length": 4,
+  "total_weight": 1.8231699788023317,
+  "path_indices": [
+    0,
+    3,
+    5,
+    7
+  ],
+  "path_claims": [
+    "CUDA is NVIDIA's platform for accelerated computing and the foundation for GPU computing.",
+    "CUDA is NVIDIA's platform for accelerated computing, providing the software layer that\nenables applications to harness the power of GPUs.",
+    "CUDA is a parallel computing platform and programming model developed by NVIDIA that\nenables dramatic increases in computing performance by harnessing the power of the GPU.",
+    "This CUDA Programming Guide is the official, comprehensive resource on the CUDA programming\nmodel and how to write code that executes on the GPU using the CUDA platform."
+  ],
+  "edge_justifications": [
+    {
+      "src": 0,
+      "dst": 3,
+      "weight": 0.6500833333333333,
+      "alpha": 0.4,
+      "semantic": 0.5833333333333334,
+      "beta": 0.3,
+      "evidence": 0.7224999999999999,
+      "gamma": 0.2,
+      "logical": 1.0,
+      "delta": 0.1,
+      "contradiction": 0.0
+    },
+    {
+      "src": 3,
+      "dst": 5,
+      "weight": 0.604985294117647,
+      "alpha": 0.4,
+      "semantic": 0.47058823529411764,
+      "beta": 0.3,
+      "evidence": 0.7224999999999999,
+      "gamma": 0.2,
+      "logical": 1.0,
+      "delta": 0.1,
+      "contradiction": 0.0
+    },
+    {
+      "src": 5,
+      "dst": 7,
+      "weight": 0.5681013513513513,
+      "alpha": 0.4,
+      "semantic": 0.3783783783783784,
+      "beta": 0.3,
+      "evidence": 0.7224999999999999,
+      "gamma": 0.2,
+      "logical": 1.0,
+      "delta": 0.1,
+      "contradiction": 0.0
+    }
+  ],
+  "contradictions": [],
+  "low_evidence_flags": [
+    {
+      "claim_idx": 0,
+      "claim": "CUDA is NVIDIA's platform for accelerated computing and the foundation for GPU computing.",
+      "source": "https://developer.nvidia.com/cuda-zone",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    },
+    {
+      "claim_idx": 3,
+      "claim": "CUDA is NVIDIA's platform for accelerated computing, providing the software layer that\nenables applications to harness the power of GPUs.",
+      "source": "https://developer.nvidia.com/cuda-zone",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    },
+    {
+      "claim_idx": 5,
+      "claim": "CUDA is a parallel computing platform and programming model developed by NVIDIA that\nenables dramatic increases in computing performance by harnessing the power of the GPU.",
+      "source": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    },
+    {
+      "claim_idx": 7,
+      "claim": "This CUDA Programming Guide is the official, comprehensive resource on the CUDA programming\nmodel and how to write code that executes on the GPU using the CUDA platform.",
+      "source": "https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html",
+      "confidence": 0.85,
+      "reason": "Claim not yet verified against primary source"
+    }
+  ],
+  "avg_semantic": 0.47743331566860975,
+  "avg_evidence": 0.7224999999999998,
+  "avg_logical": 1.0,
+  "avg_contradiction": 0.0,
+  "overall_confidence": 0.7077233262674439,
+  "recommendation": "Pfad als konsistent betrachtet. Empfohlen für weitere Verarbeitung.",
+  "type": "consensus_validation_report"
+}

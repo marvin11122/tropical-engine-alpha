@@ -1,0 +1,65 @@
+# Tropical Engine Training Dataset - α.6/α.7 Final
+# Field definitions (single):
+#   kernel_ms_per_iter   : ms per kernel launch (repeated reps)
+#   h2d_ms_total         : total H2D transfer for all reps
+#   d2h_ms_total         : total D2H transfer for all reps
+#   end_to_end_ms_total  : wall-clock time for all reps (H2D+kernel+D2H+sync)
+#   cpu_ms_per_iter      : CPU reference time per iteration
+#   data_residency       : "host" or "gpu_resident"
+#   validation           : true/false
+
+# Field definitions (batch):
+#   batch_size           : number of batch operations
+#   h2d_ms               : H2D transfer for all batch elements
+#   kernel_ms_total      : total kernel time for all batch elements
+#   kernel_ms_per_op     : kernel time per batch operation
+#   d2h_ms               : D2H transfer for all batch elements
+#   end_to_end_ms        : total end-to-end time
+#   ms_per_operation     : end-to-end / batch_size
+#   geval_per_sec        : candidate evaluations per second
+
+# === Single Matrix Measurements ===
+# === 128³ ===
+{"shape_mkn": [128, 128, 128], "backend": "cuda", "kernel_ms_per_iter": 0.011264, "h2d_ms_total": 0.061440, "d2h_ms_total": 0.056800, "end_to_end_ms_total": 1.244640, "iterations": 100, "cpu_ms_per_iter": 0.448210, "data_residency": "host", "validation": true}
+{"shape_mkn": [128, 128, 128], "backend": "cuda", "kernel_ms_per_iter": 0.011407, "h2d_ms_total": 0.000000, "d2h_ms_total": 0.000000, "end_to_end_ms_total": 1.140736, "iterations": 100, "cpu_ms_per_iter": null, "data_residency": "gpu_resident", "validation": true}
+
+# === 256³ ===
+{"shape_mkn": [256, 256, 256], "backend": "cuda", "kernel_ms_per_iter": 0.065219, "h2d_ms_total": 0.148480, "d2h_ms_total": 0.418592, "end_to_end_ms_total": 7.088928, "iterations": 100, "cpu_ms_per_iter": 3.456237, "data_residency": "host", "validation": true}
+{"shape_mkn": [256, 256, 256], "backend": "cuda", "kernel_ms_per_iter": 0.068280, "h2d_ms_total": 0.000000, "d2h_ms_total": 0.000000, "end_to_end_ms_total": 6.828032, "iterations": 100, "cpu_ms_per_iter": null, "data_residency": "gpu_resident", "validation": true}
+
+# === 512³ ===
+{"shape_mkn": [512, 512, 512], "backend": "cuda", "kernel_ms_per_iter": 0.522988, "h2d_ms_total": 0.579840, "d2h_ms_total": 0.577152, "end_to_end_ms_total": 53.455746, "iterations": 100, "cpu_ms_per_iter": 36.421477, "data_residency": "host", "validation": true}
+{"shape_mkn": [512, 512, 512], "backend": "cuda", "kernel_ms_per_iter": 0.519772, "h2d_ms_total": 0.000000, "d2h_ms_total": 0.000000, "end_to_end_ms_total": 51.977215, "iterations": 100, "cpu_ms_per_iter": null, "data_residency": "gpu_resident", "validation": true}
+
+# === 1024³ ===
+{"shape_mkn": [1024, 1024, 1024], "backend": "cuda", "kernel_ms_per_iter": 3.988777, "h2d_ms_total": 1.808032, "d2h_ms_total": 3.690496, "end_to_end_ms_total": 404.376221, "iterations": 100, "cpu_ms_per_iter": 333.588433, "data_residency": "host", "validation": true}
+{"shape_mkn": [1024, 1024, 1024], "backend": "cuda", "kernel_ms_per_iter": 3.952988, "h2d_ms_total": 0.000000, "d2h_ms_total": 0.000000, "end_to_end_ms_total": 395.298828, "iterations": 100, "cpu_ms_per_iter": null, "data_residency": "gpu_resident", "validation": true}
+
+# === 2048³ ===
+{"shape_mkn": [2048, 2048, 2048], "backend": "cuda", "kernel_ms_per_iter": 33.202595, "h2d_ms_total": 6.863616, "d2h_ms_total": 11.848000, "end_to_end_ms_total": 3338.970947, "iterations": 100, "cpu_ms_per_iter": 2954.966072, "data_residency": "host", "validation": true}
+{"shape_mkn": [2048, 2048, 2048], "backend": "cuda", "kernel_ms_per_iter": 32.620697, "h2d_ms_total": 0.000000, "d2h_ms_total": 0.000000, "end_to_end_ms_total": 3262.069824, "iterations": 100, "cpu_ms_per_iter": null, "data_residency": "gpu_resident", "validation": true}
+
+# === Batch Measurements (α.7) ===
+# === 512³, Batch 1, Host ===
+{"shape_mkn": [512, 512, 512], "batch_size": 1, "backend": "cuda_host", "h2d_ms": 0.193888, "kernel_ms_total": 0.693952, "kernel_ms_per_op": 0.693952, "d2h_ms": 0.323008, "end_to_end_ms": 1.21085, "ms_per_operation": 1.21085, "gevall_per_sec": 1.108460e+11, "data_residency": "host", "validation": true}
+
+# === 512³, Batch 10, Host ===
+{"shape_mkn": [512, 512, 512], "batch_size": 10, "backend": "cuda_host", "h2d_ms": 2.20166, "kernel_ms_total": 5.83424, "kernel_ms_per_op": 0.583424, "d2h_ms": 2.40618, "end_to_end_ms": 10.4421, "ms_per_operation": 1.04421, "gevall_per_sec": 1.285354e+11, "data_residency": "host", "validation": true}
+
+# === 512³, Batch 100, Host ===
+{"shape_mkn": [512, 512, 512], "batch_size": 100, "backend": "cuda_host", "h2d_ms": 21.7468, "kernel_ms_total": 60.4169, "kernel_ms_per_op": 0.604169, "d2h_ms": 26.797, "end_to_end_ms": 108.961, "ms_per_operation": 1.08961, "gevall_per_sec": 1.231801e+11, "data_residency": "host", "validation": true}
+
+# === 512³, Batch 1, GPU-Resident ===
+{"shape_mkn": [512, 512, 512], "batch_size": 1, "backend": "cuda_resident", "h2d_ms": 0.0, "kernel_ms_total": 0.677056, "kernel_ms_per_op": 0.677056, "d2h_ms": 0.0, "end_to_end_ms": 0.677056, "ms_per_operation": 0.677056, "gevall_per_sec": 1.982373e+11, "data_residency": "gpu_resident", "validation": true}
+
+# === 512³, Batch 10, GPU-Resident ===
+{"shape_mkn": [512, 512, 512], "batch_size": 10, "backend": "cuda_resident", "h2d_ms": 0.0, "kernel_ms_total": 6.07658, "kernel_ms_per_op": 0.607658, "d2h_ms": 0.0, "end_to_end_ms": 6.07658, "ms_per_operation": 0.607658, "gevall_per_sec": 2.208772e+11, "data_residency": "gpu_resident", "validation": true}
+
+# === 512³, Batch 100, GPU-Resident ===
+{"shape_mkn": [512, 512, 512], "batch_size": 100, "backend": "cuda_resident", "h2d_ms": 0.0, "kernel_ms_total": 59.8096, "kernel_ms_per_op": 0.598096, "d2h_ms": 0.0, "end_to_end_ms": 59.8096, "ms_per_operation": 0.598096, "gevall_per_sec": 2.244083e+11, "data_residency": "gpu_resident", "validation": true}
+
+# === 1024³, Batch 10, Host ===
+{"shape_mkn": [1024, 1024, 1024], "batch_size": 10, "backend": "cuda_host", "h2d_ms": 11.9091, "kernel_ms_total": 52.3157, "kernel_ms_per_op": 5.23157, "d2h_ms": 18.031, "end_to_end_ms": 82.2558, "ms_per_operation": 8.22558, "gevall_per_sec": 1.305370e+11, "data_residency": "host", "validation": true}
+
+# === 1024³, Batch 10, GPU-Resident ===
+{"shape_mkn": [1024, 1024, 1024], "batch_size": 10, "backend": "cuda_resident", "h2d_ms": 0.0, "kernel_ms_total": 55.1932, "kernel_ms_per_op": 5.51932, "d2h_ms": 0.0, "end_to_end_ms": 55.1932, "ms_per_operation": 5.51932, "gevall_per_sec": 1.945422e+11, "data_residency": "gpu_resident", "validation": true}
